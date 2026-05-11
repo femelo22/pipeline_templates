@@ -1,0 +1,27 @@
+name: Pipeline Main - CI
+
+on:
+  workflow_dispatch:
+
+
+jobs:
+  meu-build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run a one-line script
+        run: echo Hello, world main! 
+
+      - name: Run a multi-line script
+        run: |
+          echo Add other actions to build Main,
+          echo test, and deploy your project
+
+  deploy-dev:
+    needs: meu-build
+    uses: femelo22/pipeline_templates/.github/workflows/main.yml@main
+    with:
+      variavel-demo: "Demo Dev"
+ 
