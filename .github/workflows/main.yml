@@ -21,7 +21,7 @@ jobs:
 
   deploy-dev:
     needs: meu-build
-    uses: femelo22/pipeline_templates/.github/workflows/main.yml@main
+    uses: femelo22/pipeline_templates/.github/workflows/demo-deploy.yml@main
     with:
       variavel-demo: "Demo Dev"
  
