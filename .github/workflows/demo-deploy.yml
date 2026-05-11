@@ -1,3 +1,5 @@
+name: WorkFlow Reusable
+
 on:
   workflow_call:
     inputs:
